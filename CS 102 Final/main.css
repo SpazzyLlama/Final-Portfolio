@@ -1,0 +1,103 @@
+/* Global styles */
+body {
+    background-color: #1a1a2e;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 0; /* Changed to 0 to let nav hit edges if desired */
+    line-height: 1.6;
+}
+
+.hero-header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #16213e;
+}
+
+.hero-header h1 {
+    color: #e94560;
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.top-nav {
+    background-color: #0f3460;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid #e94560;
+}
+
+.top-nav a {
+    color: #ffffff;
+    padding: 8px 15px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 5px;
+    border-radius: 4px;
+}
+
+.top-nav a:hover, .top-nav a.active {
+    background-color: #e94560;
+}
+
+main {
+    padding: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Sounds page layout */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.dance-gif {
+    width: 150px;
+    visibility: hidden; /* Hidden by default, script shows them */
+    border-radius: 8px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    background-color: #e94560;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ffffff;
+    color: #e94560;
+}
+
+/* Table styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #16213e;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #e94560;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #888;
+}
